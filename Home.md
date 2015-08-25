@@ -1,6 +1,6 @@
 Bienvenue sur le wiki d'openclass
 
-[TODO List]
+[TODO List](TodoList)
 
-[Bugs]
+[Bugs](Bugs)
 
